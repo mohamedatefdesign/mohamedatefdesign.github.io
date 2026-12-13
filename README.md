@@ -1,3 +1,3 @@
 # mohamedatefdesign.github.io
 
-Portfolio.
+Portfolio. The site is index.html at the root.
